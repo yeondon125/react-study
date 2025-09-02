@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 
 type Props = {
   count: number;
@@ -6,6 +6,9 @@ type Props = {
 };
 
 function A({ count, Pr }: Props) {
+  useEffect(() => {
+    console.log(count);
+  }, [count]);
   return (
     <>
       <div>카운트 : {count}</div>
